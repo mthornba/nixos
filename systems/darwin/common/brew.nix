@@ -59,6 +59,7 @@ in
       "pvetui"
       "siggy"
       "splashboard"
+      "ttl"
     ];
     
     casks = [
