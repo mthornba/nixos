@@ -6,6 +6,7 @@ let
     ./modules/neovim.nix
     ./modules/palitronica.nix
     ./modules/taskwarrior.nix
+    ./modules/twe.nix
   ];
 in
 {
