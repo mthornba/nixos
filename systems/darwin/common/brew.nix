@@ -49,7 +49,6 @@ in
 
     # List of Homebrew formulae to install
     brews = [
-      "azure-cli"
       "ekphos"
       "herald"
       "as-foss/mandible/mandible"
@@ -63,6 +62,8 @@ in
     ];
     
     casks = [
+      # Migrated from homebrew/core to homebrew/cask upstream
+      "azure-cli"
       "browserino"
       "finicky"
       "logseq"
