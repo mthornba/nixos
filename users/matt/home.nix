@@ -412,6 +412,9 @@ in
       settings = {
         adjust-cell-width = "5%";
         background-blur-radius = 30;
+        background-image = "/Users/matt/Downloads/pexels-nicola-narracci-157460431-38695396.jpg";
+        background-image-fit = "cover";
+        background-image-opacity = 0.10;
         background-opacity = 0.90;
         bell-features = "no-attention,border,title";
         cursor-text = "cell-background";
