@@ -59,6 +59,9 @@ in
       "siggy"
       "splashboard"
       "ttl"
+    ] ++ lib.optionals pkgs.stdenv.hostPlatform.isAarch64 [
+      # Apple Silicon only: the formula ships no x86_64-darwin release artifact
+      "WindustH/tap/pdf-tui"
     ];
     
     casks = [

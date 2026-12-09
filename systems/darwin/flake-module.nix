@@ -37,6 +37,7 @@ let
             "herald-email/homebrew-herald" = inputs.homebrew-herald;
             "as-foss/homebrew-mandible" = inputs.homebrew-as-foss;
             "ZenNotes/homebrew-tap" = inputs.homebrew-zennotes;
+            "WindustH/homebrew-tap" = inputs.homebrew-windusth;
           };
 
           mutableTaps = false;

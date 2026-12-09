@@ -208,6 +208,22 @@
         "type": "github"
       }
     },
+    "homebrew-windusth": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795179745,
+        "narHash": "sha256-XAyWO2hx++44m4HFWsQjlNaghV0knI5FtrZNh2CGLLQ=",
+        "owner": "WindustH",
+        "repo": "homebrew-tap",
+        "rev": "bf0536fb309b2e5e86abc6b07c09ad5615f23200",
+        "type": "github"
+      },
+      "original": {
+        "owner": "WindustH",
+        "repo": "homebrew-tap",
+        "type": "github"
+      }
+    },
     "homebrew-zennotes": {
       "flake": false,
       "locked": {
@@ -312,6 +328,7 @@
         "homebrew-johnsideserf": "homebrew-johnsideserf",
         "homebrew-services": "homebrew-services",
         "homebrew-unhappychoice": "homebrew-unhappychoice",
+        "homebrew-windusth": "homebrew-windusth",
         "homebrew-zennotes": "homebrew-zennotes",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
