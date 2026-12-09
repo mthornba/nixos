@@ -7,6 +7,10 @@
     nix-darwin.url = "github:LnL7/nix-darwin/nix-darwin-26.05";
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
     nix-homebrew.url = "github:zhaofengli-wip/nix-homebrew";
+    # Track brew itself alongside homebrew-core: core formulae regularly use DSL
+    # that only exists in recent brew releases (e.g. bottle `manifest_sha256`).
+    brew-src = { url = "github:Homebrew/brew"; flake = false; };
+    nix-homebrew.inputs.brew-src.follows = "brew-src";
     homebrew-bundle = { url = "github:homebrew/homebrew-bundle"; flake = false; };
     homebrew-core = { url = "github:homebrew/homebrew-core"; flake = false; };
     homebrew-cask = { url = "github:homebrew/homebrew-cask"; flake = false; };
