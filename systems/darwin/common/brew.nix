@@ -49,6 +49,7 @@ in
 
     # List of Homebrew formulae to install
     brews = [
+      "bookokrat"
       "ekphos"
       "herald"
       "as-foss/mandible/mandible"
