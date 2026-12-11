@@ -25,6 +25,7 @@
     homebrew-as-foss = { url = "github:as-foss/homebrew-mandible"; flake = false; };
     homebrew-zennotes = { url = "github:ZenNotes/homebrew-tap"; flake = false; };
     homebrew-windusth = { url = "github:WindustH/homebrew-tap"; flake = false; };
+    homebrew-mijowi = { url = "github:mijowi/homebrew-tap"; flake = false; };
   };
 
   nixConfig = {

@@ -38,6 +38,7 @@ let
             "as-foss/homebrew-mandible" = inputs.homebrew-as-foss;
             "ZenNotes/homebrew-tap" = inputs.homebrew-zennotes;
             "WindustH/homebrew-tap" = inputs.homebrew-windusth;
+            "mijowi/homebrew-tap" = inputs.homebrew-mijowi;
           };
 
           mutableTaps = false;

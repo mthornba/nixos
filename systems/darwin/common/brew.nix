@@ -50,6 +50,7 @@ in
     # List of Homebrew formulae to install
     brews = [
       "bookokrat"
+      "mijowi/tap/edamame"
       "ekphos"
       "herald"
       "as-foss/mandible/mandible"

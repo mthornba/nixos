@@ -176,6 +176,22 @@
         "type": "github"
       }
     },
+    "homebrew-mijowi": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796534373,
+        "narHash": "sha256-BbRcVaCSnsdTFJQnm61v0Qtl/6hbTLmq2NRi/6lkWJs=",
+        "owner": "mijowi",
+        "repo": "homebrew-tap",
+        "rev": "1cc551d53c0d85403d9240579147d5326dbf3548",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mijowi",
+        "repo": "homebrew-tap",
+        "type": "github"
+      }
+    },
     "homebrew-services": {
       "flake": false,
       "locked": {
@@ -326,6 +342,7 @@
         "homebrew-erickochen": "homebrew-erickochen",
         "homebrew-herald": "homebrew-herald",
         "homebrew-johnsideserf": "homebrew-johnsideserf",
+        "homebrew-mijowi": "homebrew-mijowi",
         "homebrew-services": "homebrew-services",
         "homebrew-unhappychoice": "homebrew-unhappychoice",
         "homebrew-windusth": "homebrew-windusth",
