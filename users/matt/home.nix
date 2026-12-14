@@ -368,7 +368,10 @@ in
     };
 
     firefox = {
-      enable = true;
+      # Darwin: installed via Homebrew cask instead. macOS protects
+      # ~/Library/Application Support/Firefox as app-private data and denies
+      # the unsigned org.nixos.firefox bundle, which breaks profile loading.
+      enable = pkgs.stdenv.isLinux;
     };
 
     fzf = {

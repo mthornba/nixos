@@ -71,6 +71,7 @@ in
       "azure-cli"
       "browserino"
       "finicky"
+      "firefox"
       "logseq"
       "orbstack"
       "plexamp"
